@@ -1,0 +1,7 @@
+name: "HejHome Tuya Switch"
+packageKey: "hejhome-tuya-switch"
+permissions:
+  zigbee: {}
+description: "Custom Edge Driver for HejHome Tuya TS0601 switches"
+vendorSupportInformation: "self"
+defaultProfile: switch-1

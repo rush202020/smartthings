@@ -1,0 +1,12 @@
+zigbeeManufacturer:
+  - id: "hejhome-1gang-switch"
+    deviceLabel: "헤이홈 스위치 1구"
+    manufacturer: "_TZE284_8jtsep2n"
+    model: "TS0601"
+    deviceProfileName: switch-1
+
+  - id: "hejhome-4gang-switch"
+    deviceLabel: "헤이홈 스위치 4구"
+    manufacturer: "_TZE284_p5yrhmcw"
+    model: "TS0601"
+    deviceProfileName: switch-4

@@ -1,0 +1,33 @@
+name: switch-4
+components:
+  - id: main
+    label: Switch 1
+    capabilities:
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
+
+  - id: switch2
+    label: Switch 2
+    capabilities:
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
+
+  - id: switch3
+    label: Switch 3
+    capabilities:
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
+
+  - id: switch4
+    label: Switch 4
+    capabilities:
+      - id: switch
+        version: 1
+    categories:
+      - name: Switch
